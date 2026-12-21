@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">NENZ Tactical</string>
+    <string name="brand_tagline">PRECISION AIRSOFT CONSUMABLES</string>
+    <string name="brand_origin">PHILIPPINES</string>
+    <string name="nav_catalog">Catalog</string>
+    <string name="nav_calc">Calc</string>
+    <string name="nav_verify">Verify</string>
+    <string name="nav_dealers">Dealers</string>
+    <string name="nav_cart">Cart</string>
+    <string name="search_placeholder">Search BBs, gas, buckings, SKU…</string>
+    <string name="legal_notice">Airsoft consumables are strictly for players 18+ and sanctioned fields. Always verify local field FPS/Joule limits and wear ANSI Z87.1+ eye protection.</string>
+    <string name="age_gate_label">I confirm I am 18 years or older and understand NENZ consumables are strictly for legal airsoft sports use in compliance with Philippine PNP-FEO and field regulations.</string>
+    <string name="scanner_permission_title">Camera Access Needed</string>
+    <string name="scanner_permission_body">Allow camera access to scan QR and batch barcodes directly on your NENZ packaging, or use manual entry below.</string>
+    <string name="scanner_grant_camera">Enable Camera Scanner</string>
+    <string name="checkout_title">Checkout</string>
+    <string name="empty_cart_title">Your loadout cart is empty</string>
+    <string name="empty_cart_body">Browse competition-grade BBs, GBB green gas, and silicone hop-up buckings.</string>
+    <string name="browse_catalog">Browse Catalog</string>
+    <string name="action_add_to_cart">Add to Cart</string>
+    <string name="action_place_order">Confirm Order</string>
+    <string name="action_verify_batch">Verify Code</string>
+    <string name="action_back">Back</string>
+</resources>

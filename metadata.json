@@ -1,0 +1,6 @@
+{
+  "name": "NENZ Tactical",
+  "description": "Precision airsoft consumables catalog, loadout and hop-up calculator, batch authenticity verifier, PH dealer locator, and checkout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
